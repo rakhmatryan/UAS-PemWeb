@@ -1,10 +1,11 @@
 import os
+from typing import Optional
 from dotenv import load_dotenv
 
 load_dotenv()
 
 
-def _normalize_database_url(url: str | None) -> str:
+def _normalize_database_url(url: Optional[str]) -> str:
     if not url:
         return "sqlite:///dev.db"
     if url.startswith("postgres://"):
