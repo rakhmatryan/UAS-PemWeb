@@ -1,0 +1,22 @@
+# Python / Flask
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Environment variables (Wajib diabaikan agar password Supabase aman)
+.env
+.env.local
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
